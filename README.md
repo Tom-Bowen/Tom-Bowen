@@ -5,12 +5,6 @@ Computer Science Student | Data Analytics & Information Systems
 
 Sydney, Australia
 
-## About Me
-
-Computer Science undergraduate at the University of
-Notre Dame Australia, with a Graduate Diploma of
-Data Analytics.
-
 Interested in data, machine learning,
 and enterprise information systems.
 
