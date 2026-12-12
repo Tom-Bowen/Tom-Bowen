@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**Tom-Bowen/Tom-Bowen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Thomas Bowen
 
-Here are some ideas to get you started:
+Computer Science Student | Data Analytics & Information Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sydney, Australia
+
+## About Me
+
+Computer Science undergraduate at the University of
+Notre Dame Australia, with a Graduate Diploma of
+Data Analytics.
+
+Interested in data, machine learning,
+and enterprise information systems.
+
+## Technical Skills
+
+- Python, SQL, JavaScript, HTML and CSS
+- Pandas, NumPy and Scikit-learn
+- Flask and SQLite
+- Power BI and Tableau
+- GitHub
+
+## Projects
+
+- Credit Card Fraud Detection
+- GeoAttend - QR Attendance Management System
+- Student Services Order Management System
+
+## Education
+
+- Bachelor of Computer Science (Expected 2027)
+- Graduate Diploma of Data Analytics
+
+## Connect
+
+www.linkedin.com/in/thomas-bowen303
