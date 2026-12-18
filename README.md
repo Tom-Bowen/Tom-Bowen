@@ -23,3 +23,7 @@ Sydney, Australia
 
 - Bachelor of Computer Science (Expected 2027)
 - Graduate Diploma of Data Analytics
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/thomas-303
