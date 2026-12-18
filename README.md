@@ -5,9 +5,6 @@ Computer Science Student | Data Analytics & Information Systems
 
 Sydney, Australia
 
-Interested in data, machine learning,
-and enterprise information systems.
-
 ## Technical Skills
 
 - Python, SQL, JavaScript, HTML and CSS
@@ -26,7 +23,3 @@ and enterprise information systems.
 
 - Bachelor of Computer Science (Expected 2027)
 - Graduate Diploma of Data Analytics
-
-## Connect
-
-www.linkedin.com/in/thomas-bowen303
