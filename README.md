@@ -21,7 +21,7 @@ Sydney, Australia
 
 ## Education
 
-- Bachelor of Computer Science (Expected 2027)
+- Bachelor of Computer Science (Ending 2027)
 - Graduate Diploma of Data Analytics
 
 ## Connect
